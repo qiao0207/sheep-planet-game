@@ -1,1 +1,485 @@
-PCFET0NUWVBFIGh0bWw+CjxodG1sIGxhbmc9InpoLUNOIj4KPGhlYWQ+CjxtZXRhIGNoYXJzZXQ9IlVURi04Ij4KPG1ldGEgbmFtZT0idmlld3BvcnQiIGNvbnRlbnQ9IndpZHRoPWRldmljZS13aWR0aCxpbml0aWFsLXNjYWxlPTEsdXNlci1zY2FsYWJsZT1ubyI+Cjx0aXRsZT7nvorkuobkuKrnvorlkIzmrL48L3RpdGxlPgo8c3R5bGU+Cip7bWFyZ2luOjA7cGFkZGluZzowO2JveC1zaXppbmc6Ym9yZGVyLWJveDt1c2VyLXNlbGVjdDpub25lOy13ZWJraXQtdGFwLWhpZ2hsaWdodC1jb2xvcjp0cmFuc3BhcmVudH0KYm9keXtmb250LWZhbWlseToiUGluZ0ZhbmcgU0MiLCJNaWNyb3NvZnQgWWFIZWkiLHNhbnMtc2VyaWY7YmFja2dyb3VuZDpsaW5lYXItZ3JhZGllbnQoMTgwZGVnLCNmN2U4ZDUgMCUsI2YwZDliOCAxMDAlKTtoZWlnaHQ6MTAwdmg7b3ZlcmZsb3c6aGlkZGVuO2Rpc3BsYXk6ZmxleDtmbGV4LWRpcmVjdGlvbjpjb2x1bW59CmhlYWRlcntwYWRkaW5nOjEwcHggMTRweCA0cHg7dGV4dC1hbGlnbjpjZW50ZXJ9Cmgxe2ZvbnQtc2l6ZToyMHB4O2NvbG9yOiM4YTVhMmI7bGV0dGVyLXNwYWNpbmc6MnB4fQouc3Vie2ZvbnQtc2l6ZToxMXB4O2NvbG9yOiNiMDhiNWU7bWFyZ2luLXRvcDoycHh9CiNzdGF0c3tkaXNwbGF5OmZsZXg7anVzdGlmeS1jb250ZW50OmNlbnRlcjtnYXA6MTRweDtwYWRkaW5nOjZweDtmb250LXNpemU6MTNweDtjb2xvcjojNmI0YTI2fQojc3RhdHMgYntjb2xvcjojZDQ1OTNhO2ZvbnQtc2l6ZToxNnB4fQojYm9hcmR7ZmxleDoxO3Bvc2l0aW9uOnJlbGF0aXZlO292ZXJmbG93OmhpZGRlbn0KLnRpbGV7cG9zaXRpb246YWJzb2x1dGU7d2lkdGg6NDRweDtoZWlnaHQ6NDRweDtib3JkZXItcmFkaXVzOjlweDtkaXNwbGF5OmZsZXg7YWxpZ24taXRlbXM6Y2VudGVyO2p1c3RpZnktY29udGVudDpjZW50ZXI7Zm9udC1zaXplOjI0cHg7Y3Vyc29yOnBvaW50ZXI7Ym94LXNoYWRvdzowIDJweCA1cHggcmdiYSg5MCw2MCwyMCwuMjgpO3RyYW5zaXRpb246dHJhbnNmb3JtIC4xMnN9Ci50aWxlOmFjdGl2ZXt0cmFuc2Zvcm06c2NhbGUoLjkyKX0KLnRpbGUuc2Vse291dGxpbmU6M3B4IHNvbGlkICNmZmQ3NmV9CiN0cmF5V3JhcHtiYWNrZ3JvdW5kOiMzYTJhMTg7Ym9yZGVyLXJhZGl1czoxNHB4IDE0cHggMCAwO3BhZGRpbmc6OXB4IDEwcHggMTJweDtib3gtc2hhZG93OjAgLTNweCAxMnB4IHJnYmEoMCwwLDAsLjIyKX0KI3RyYXlMYWJlbHtjb2xvcjojZDhiOThhO2ZvbnQtc2l6ZToxMXB4O3RleHQtYWxpZ246Y2VudGVyO21hcmdpbi1ib3R0b206NnB4fQojdHJheXtkaXNwbGF5OmZsZXg7anVzdGlmeS1jb250ZW50OmNlbnRlcjtnYXA6NXB4O21pbi1oZWlnaHQ6NTBweH0KLnNsb3R7d2lkdGg6NDZweDtoZWlnaHQ6NTBweDtib3JkZXItcmFkaXVzOjlweDtiYWNrZ3JvdW5kOnJnYmEoMjU1LDI1NSwyNTUsLjEwKX0KLnNsb3QgLnRpbGV7cG9zaXRpb246c3RhdGljO3dpZHRoOjQ0cHg7aGVpZ2h0OjQ2cHg7Y3Vyc29yOmRlZmF1bHR9CiN0cmF5QmFyV3JhcHtoZWlnaHQ6NnB4O2JhY2tncm91bmQ6cmdiYSgyNTUsMjU1LDI1NSwuMTIpO2JvcmRlci1yYWRpdXM6M3B4O21hcmdpbi10b3A6OHB4O292ZXJmbG93OmhpZGRlbn0KI3RyYXlCYXJ7aGVpZ2h0OjEwMCU7d2lkdGg6MCU7YmFja2dyb3VuZDpsaW5lYXItZ3JhZGllbnQoOTBkZWcsI2U4YjA0YiwjZDQ1OTNhKTt0cmFuc2l0aW9uOndpZHRoIC4yc30KI21hc2t7cG9zaXRpb246Zml4ZWQ7aW5zZXQ6MDtiYWNrZ3JvdW5kOnJnYmEoNDAsMjQsOCwuNjIpO2Rpc3BsYXk6ZmxleDthbGlnbi1pdGVtczpjZW50ZXI7anVzdGlmeS1jb250ZW50OmNlbnRlcjtmbGV4LWRpcmVjdGlvbjpjb2x1bW47Z2FwOjE0cHg7ei1pbmRleDo1MH0KI21hc2sgaDJ7Y29sb3I6I2ZmZTljODtmb250LXNpemU6MjZweH0KI21hc2sgcHtjb2xvcjojZThjZmE4O2ZvbnQtc2l6ZToxNHB4O3RleHQtYWxpZ246Y2VudGVyO2xpbmUtaGVpZ2h0OjEuNztwYWRkaW5nOjAgMzBweH0KI21hc2sgYnV0dG9ue2JhY2tncm91bmQ6bGluZWFyLWdyYWRpZW50KDEzNWRlZywjZThiMDRiLCNkNDU5M2EpO2JvcmRlcjpub25lO2NvbG9yOiNmZmY7Zm9udC1zaXplOjE2cHg7cGFkZGluZzoxMXB4IDQycHg7Ym9yZGVyLXJhZGl1czoyNHB4O2N1cnNvcjpwb2ludGVyO2xldHRlci1zcGFjaW5nOjJweH0KLmhpZGV7ZGlzcGxheTpub25lIWltcG9ydGFudH0KPC9zdHlsZT4KPC9oZWFkPgo8Ym9keT4KPGhlYWRlcj4KPGgxPue+iuS6huS4que+iiDCtyDmmJ/nkIPniYg8L2gxPgo8ZGl2IGNsYXNzPSJzdWIiPuWghuWPoOa2iOmZpOWwj+a4uOaIjyDvvZwg5bCP5ri45oiP6aG555uu6Zif6ZW/6ZifIMK3IOmmluS7tuWunueJqeaIkOWTgTwvZGl2Pgo8L2hlYWRlcj4KPGRpdiBpZD0ic3RhdHMiPgo8c3Bhbj7nrKwgPGIgaWQ9ImxldmVsIj4xPC9iPiDlhbM8L3NwYW4+CjxzcGFuPuWJqeS9mSA8YiBpZD0ibGVmdCI+MTU8L2I+IOWdlzwvc3Bhbj4KPHNwYW4+5rSX54mMIDxiIGlkPSJzaHVmZmxlcyI+MTwvYj4g5qyhPC9zcGFuPgo8L2Rpdj4KPGRpdiBpZD0iYm9hcmQiPjwvZGl2Pgo8ZGl2IGlkPSJ0cmF5V3JhcCI+CjxkaXYgaWQ9InRyYXlMYWJlbCI+4oCUIOanveS9je+8iDcg5qC8IMK3IOmbhum9kCAzIOS4quWQjOasvuiHquWKqOa2iOmZpO+8ieKAlDwvZGl2Pgo8ZGl2IGlkPSJ0cmF5Ij48L2Rpdj4KPGRpdiBpZD0idHJheUJhcldyYXAiPjxkaXYgaWQ9InRyYXlCYXIiPjwvZGl2PjwvZGl2Pgo8L2Rpdj4KPGRpdiBpZD0ibWFzayI+CjxoMiBpZD0ibWFza1RpdGxlIj7nvorkuobkuKrnvoogwrcg5pif55CD54mIPC9oMj4KPHAgaWQ9Im1hc2tUZXh0Ij7njqnms5XvvJrngrnkuIvpnaLnmoTlnZfmlLbov5vmp73kvY3vvIzpm4bpvZAgMyDkuKrlkIzmrL7ljbPmtojpmaTjgII8YnI+5qe95L2N5ruhIDcg5Liq6L+Y5rKh5raI6Zmk5bCx6L6T5LqG4oCU4oCU5YOP5LiN5YOP5L2g6LWw6L+H55qE6Lev77yfPC9wPgo8YnV0dG9uIGlkPSJzdGFydEJ0biI+5byAIOWniyDmuLgg5oiPPC9idXR0b24+CjwvZGl2Pgo8c2NyaXB0Pgpjb25zdCBLSU5EUz1bJ/CfkJEnLCfirZAnLCfwn4y1Jywn8J+MmScsJ/Cfm7gnLCfimITvuI8nLCfwn5StJywn8J+qkCcsJ/CfjI0nLCfwn5qAJ107CmNvbnN0IEtJTkROPTg7CmxldCB0aWxlcz1bXSx0cmF5PVtdLGxldmVsPTEsc2h1ZmZsZXM9MSxwbGF5aW5nPWZhbHNlOwpjb25zdCBib2FyZD1kb2N1bWVudC5nZXRFbGVtZW50QnlJZCgnYm9hcmQnKSx0cmF5RWw9ZG9jdW1lbnQuZ2V0RWxlbWVudEJ5SWQoJ3RyYXknKSxtYXNrPWRvY3VtZW50LmdldEVsZW1lbnRCeUlkKCdtYXNrJyk7CmZ1bmN0aW9uIHN0YXJ0R2FtZSgpe3RpbGVzPVtdO3RyYXk9W107c2h1ZmZsZXM9MTtwbGF5aW5nPXRydWU7CiBkb2N1bWVudC5nZXRFbGVtZW50QnlJZCgnc2h1ZmZsZXMnKS50ZXh0Q29udGVudD1zaHVmZmxlczsKIGNvbnN0IG49MTUqbGV2ZWwrIChsZXZlbC0xKSo2OwogY29uc3Qga2luZHM9S0lORFMuc2xpY2UoMCxNYXRoLm1pbig0K2xldmVsLEtJTkROKSk7CiBjb25zdCBwZXI9TWF0aC5jZWlsKG4vMyk7CiBmb3IobGV0IGk9MDtpPHBlcjtpKyspe2NvbnN0IGs9a2luZHNbaSVraW5kcy5sZW5ndGhdO2ZvcihsZXQgaj0wO2o8MztqKyspdGlsZXMucHVzaChrKTt9CiBmb3IobGV0IGk9dGlsZXMubGVuZ3RoLTE7aT4wO2ktLSl7Y29uc3Qgaj1NYXRoLmZsb29yKE1hdGgucmFuZG9tKCkqKGkrMSkpO1t0aWxlc1tpXSx0aWxlc1tqXV09W3RpbGVzW2pdLHRpbGVzW2ldXTt9CiByZW5kZXJBbGwoKTt1cGRhdGVTdGF0cygpOwogbWFzay5jbGFzc0xpc3QuYWRkKCdoaWRlJyk7fQpmdW5jdGlvbiByZW5kZXJBbGwoKXsKIGJvYXJkLmlubmVySFRNTD0nJzt0cmF5RWwuaW5uZXJIVE1MPScnOwogY29uc3QgVz1ib2FyZC5jbGllbnRXaWR0aHx8MzYwLEg9Ym9hcmQuY2xpZW50SGVpZ2h0fHw0MjA7CiB0aWxlcy5mb3JFYWNoKChrLGkpPT57CiAgY29uc3QgZGVwdGg9TWF0aC5mbG9vcihpLzkpLCBpZHg9aSU5OwogIGNvbnN0IHJvdz1NYXRoLmZsb29yKGlkeC8zKSwgY29sPWlkeCUzOwogIGNvbnN0IHg9Y29sKihXLTYwKS8zICsgMjIgKyBkZXB0aCoxNDsKICBjb25zdCB5PXJvdyooSC0xNDApLzMgKyAyNCArIGRlcHRoKjEwOwogIGNvbnN0IHQ9ZG9jdW1lbnQuY3JlYXRlRWxlbWVudCgnZGl2Jyk7CiAgdC5jbGFzc05hbWU9J3RpbGUnKyhkZXB0aD4wPycgc2VsJzonJyk7CiAgdC5zdHlsZS5sZWZ0PXgrJ3B4Jzt0LnN0eWxlLnRvcD15KydweCc7CiAgdC5zdHlsZS56SW5kZXg9aTsKICB0LnN0eWxlLmJhY2tncm91bmQ9JyNmZmYnOwogIHQudGV4dENvbnRlbnQ9azsKICB0Lm9uY2xpY2s9KCk9PnBpY2soaSx0KTsKICBib2FyZC5hcHBlbmRDaGlsZCh0KTt9KTsKIHRyYXkuZm9yRWFjaChrPT57Y29uc3Qgcz1kb2N1bWVudC5jcmVhdGVFbGVtZW50KCdkaXYnKTtzLmNsYXNzTmFtZT0nc2xvdCc7cy5pbm5lckhUTUw9JzxkaXYgY2xhc3M9InRpbGUiIHN0eWxlPSJiYWNrZ3JvdW5kOiNmZmYiPicraysnPC9kaXY+Jzt0cmF5RWwuYXBwZW5kQ2hpbGQocyk7fSk7CiBmb3IobGV0IGk9dHJheS5sZW5ndGg7aTw3O2krKyl7Y29uc3Qgcz1kb2N1bWVudC5jcmVhdGVFbGVtZW50KCdkaXYnKTtzLmNsYXNzTmFtZT0nc2xvdCc7dHJheUVsLmFwcGVuZENoaWxkKHMpO319CmZ1bmN0aW9uIHRvcFRpbGUoaSl7CiBmb3IobGV0IGo9dGlsZXMubGVuZ3RoLTE7aj5pO2otLSl7CiAgY29uc3QgYT1sYXllck9mKGkpLGI9bGF5ZXJPZihqKTsKICBpZihiPT09YSsxfHxiPT09YSl7CiAgIGNvbnN0IGF4PWNvbE9mKGkpLGF5PXJvd09mKGkpLGJ4PWNvbE9mKGopLGJ5PXJvd09mKGopOwogICBpZihiPT09YSYmTWF0aC5hYnMoYXgtYngpPD0xJiZNYXRoLmFicyhheS1ieSk8PTEpcmV0dXJuIGZhbHNlOwogIH19CiByZXR1cm4gdHJ1ZTt9CmZ1bmN0aW9uIGxheWVyT2YoaSl7cmV0dXJuIE1hdGguZmxvb3IoaS85KX0KZnVuY3Rpb24gY29sT2YoaSl7cmV0dXJuIChpJTkpJTN9CmZ1bmN0aW9uIHJvd09mKGkpe3JldHVybiBNYXRoLmZsb29yKChpJTkpLzMpfQpmdW5jdGlvbiBwaWNrKGksdCl7CiBpZighcGxheWluZ3x8dHJheS5sZW5ndGg+PTcpcmV0dXJuOwogaWYoIXRvcFRpbGUoaSkpe3QuYW5pbWF0ZShbe3RyYW5zZm9ybTondHJhbnNsYXRlWCgwKSd9LHt0cmFuc2Zvcm06J3RyYW5zbGF0ZVgoLTRweCknfSx7dHJhbnNmb3JtOid0cmFuc2xhdGVYKDRweCknfSx7dHJhbnNmb3JtOid0cmFuc2xhdGVYKDApJ31dLHtkdXJhdGlvbjoxNjB9KTtyZXR1cm47fQogY29uc3Qgaz10aWxlc1tpXTsKIHRpbGVzLnNwbGljZShpLDEpOwogdHJheS5wdXNoKGspOwogdHJheS5zb3J0KChhLGIpPT5LSU5EUy5pbmRleE9mKGEpLUtJTkRTLmluZGV4T2YoYikpOwogLy8g5LiJ5raICiBsZXQgcmVtb3ZlZD1mYWxzZTsKIGZvcihsZXQgeD0wO3grMjx0cmF5Lmxlbmd0aDt4KyspewogIGlmKHRyYXlbeF09PT10cmF5W3grMV0mJnRyYXlbeF09PT10cmF5W3grMl0pe3RyYXkuc3BsaWNlKHgsMyk7cmVtb3ZlZD10cnVlO2JyZWFrO319CiBpZihyZW1vdmVkJiZ0cmF5Lmxlbmd0aD09PTAmJnRpbGVzLmxlbmd0aD09PTApe3dpbigpO3JldHVybjt9CiByZW5kZXJBbGwoKTt1cGRhdGVTdGF0cygpOwogaWYodHJheS5sZW5ndGg+PTcpbG9zZSgpO30KZnVuY3Rpb24gdXBkYXRlU3RhdHMoKXsKIGRvY3VtZW50LmdldEVsZW1lbnRCeUlkKCdsZWZ0JykudGV4dENvbnRlbnQ9dGlsZXMubGVuZ3RoOwogY29uc3QgYmFyPWRvY3VtZW50LmdldEVsZW1lbnRCeUlkKCd0cmF5QmFyJyk7CiBiYXIuc3R5bGUud2lkdGg9KHRyYXkubGVuZ3RoLzcqMTAwKSsnJSc7fQpmdW5jdGlvbiB3aW4oKXtwbGF5aW5nPWZhbHNlOwogZG9jdW1lbnQuZ2V0RWxlbWVudEJ5SWQoJ21hc2tUaXRsZScpLnRleHRDb250ZW50PSfwn46JIOi/h+WFs++8gSc7CiBkb2N1bWVudC5nZXRFbGVtZW50QnlJZCgnbWFza1RleHQnKS5pbm5lckhUTUw9J+esrCAnK2xldmVsKycg5YWz5a6M5oiQ77yM5Ymp5L2Z5rSX54mMICcrc2h1ZmZsZXMrJyDmrKHjgII8YnI+6Zq+5bqm6L+Y5Lya5Y2H57qn4oCU4oCU5LiL5YWz5Z2X5pu05aSa44CB5Z2R5pu05rex44CCJzsKIGRvY3VtZW50LmdldEVsZW1lbnRCeUlkKCdzdGFydEJ0bicpLnRleHRDb250ZW50PSfkuIsg5LiAIOWFsyc7CiBsZXZlbCsrO2RvY3VtZW50LmdldEVsZW1lbnRCeUlkKCdsZXZlbCcpLnRleHRDb250ZW50PWxldmVsOwogbWFzay5jbGFzc0xpc3QucmVtb3ZlKCdoaWRlJyk7fQpmdW5jdGlvbiBsb3NlKCl7cGxheWluZz1mYWxzZTsKIGRvY3VtZW50LmdldEVsZW1lbnRCeUlkKCdtYXNrVGl0bGUnKS50ZXh0Q29udGVudD0n5qe95L2N5ruh5LqGJzsKIGRvY3VtZW50LmdldEVsZW1lbnRCeUlkKCdtYXNrVGV4dCcpLmlubmVySFRNTD0n56ysICcrbGV2ZWwrJyDlhbPvvIzlt67kuIDngrnjgII8YnI+6L+Z5qy+5LyR6Zey5bCP5ri45oiP55qE5bm/5ZGK5L2N5bCx5Zyo6L+Z4oCU4oCU5aSN5rS755yL5LiA5qyh5bm/5ZGK44CCJzsKIGRvY3VtZW50LmdldEVsZW1lbnRCeUlkKCdzdGFydEJ0bicpLnRleHRDb250ZW50PSfph40g6K+VJzsKIG1hc2suY2xhc3NMaXN0LnJlbW92ZSgnaGlkZScpO30KZG9jdW1lbnQuZ2V0RWxlbWVudEJ5SWQoJ3N0YXJ0QnRuJykub25jbGljaz1zdGFydEdhbWU7CmlmKGxvY2F0aW9uLnNlYXJjaC5pbmRleE9mKCdhdXRvPTEnKT49MClzdGFydEdhbWUoKTsKd2luZG93LmFkZEV2ZW50TGlzdGVuZXIoJ3Jlc2l6ZScsKCk9PntpZihwbGF5aW5nKXJlbmRlckFsbCgpfSk7Cjwvc2NyaXB0Pgo8L2JvZHk+CjwvaHRtbD4K
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<title>羊了个羊 · 星球版 v2</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;user-select:none;-webkit-user-select:none;-webkit-tap-highlight-color:transparent}
+html,body{height:100%}
+body{font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;background:radial-gradient(120% 90% at 50% 0%,#1b2a5e 0%,#0e1220 60%,#090b14 100%);color:#eaf0ff;overflow:hidden;display:flex;flex-direction:column;touch-action:manipulation}
+header{display:flex;align-items:center;justify-content:space-between;padding:10px 12px 4px}
+h1{font-size:17px;letter-spacing:1px;color:#cfe0ff}
+#lvTag{display:inline-block;margin-left:8px;font-size:12px;color:#0b2018;background:#7fe3c0;border-radius:999px;padding:2px 9px;font-weight:700;vertical-align:2px}
+#hdR{display:flex;align-items:center;gap:8px}
+#adTag{font-size:11px;color:#9fb2e8;border:1px solid #33406e;border-radius:999px;padding:3px 8px}
+#muteBtn{font-size:17px;background:#1a2340;border:1px solid #33406e;color:#eaf0ff;border-radius:10px;width:38px;height:32px;line-height:1;cursor:pointer}
+#muteBtn:active{transform:scale(.93)}
+#stats{text-align:center;font-size:12.5px;color:#9fb2e8;padding:2px 0 4px}
+#stats b{color:#ffd76e;font-size:15px}
+#streakTag{display:none;font-size:11px;color:#ffb27f;border:1px solid #7a4a2e;border-radius:999px;padding:2px 8px;margin-left:6px}
+#board{flex:1;position:relative;overflow:hidden;margin:2px 6px}
+.tile{position:absolute;border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:26px;cursor:pointer;background:linear-gradient(180deg,#fdfdff,#e7ebf7);box-shadow:0 2px 6px rgba(0,0,0,.45),0 0 0 1px rgba(255,255,255,.15) inset;transition:transform .1s;will-change:transform}
+.tile:active{transform:scale(.94)}
+.tile.dim{filter:brightness(.72) saturate(.75)}
+#props{display:flex;justify-content:center;gap:10px;padding:6px 0 2px}
+.propBtn{font-size:13px;font-weight:700;color:#eaf0ff;background:#1a2340;border:1px solid #3a4a86;border-radius:999px;padding:7px 14px;cursor:pointer}
+.propBtn:active{transform:scale(.94)}
+.propBtn.ad{color:#ffd76e;border-color:#7a6a2e;background:#241f10}
+.propBtn:disabled{opacity:.45;cursor:default}
+#trayWrap{background:linear-gradient(180deg,#161d38,#10142a);border-radius:16px 16px 0 0;padding:8px 10px calc(12px + env(safe-area-inset-bottom));box-shadow:0 -4px 16px rgba(0,0,0,.5)}
+#trayLabel{color:#8fa0d8;font-size:11px;text-align:center;margin-bottom:6px}
+#tray{display:flex;justify-content:center;gap:5px;min-height:54px}
+.slot{width:46px;height:50px;border-radius:10px;background:rgba(255,255,255,.07);box-shadow:0 0 0 1px rgba(255,255,255,.06) inset;display:flex;align-items:center;justify-content:center;font-size:26px}
+.slot.pop{animation:pop .18s}
+@keyframes pop{0%{transform:scale(.4)}70%{transform:scale(1.12)}100%{transform:scale(1)}}
+#trayBarWrap{height:4px;background:rgba(255,255,255,.08);border-radius:99px;margin-top:8px;overflow:hidden}
+#trayBar{height:100%;width:0;background:linear-gradient(90deg,#7fe3c0,#ffd76e,#ff7f6e);border-radius:99px;transition:width .2s}
+#mask{position:fixed;inset:0;background:rgba(6,9,20,.86);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:24px;z-index:80}
+#mask.hide{display:none}
+#mask h2{font-size:24px;margin-bottom:10px}
+#mask p{font-size:14px;color:#b8c6f2;line-height:1.8;margin-bottom:18px;white-space:pre-line}
+#mask button{font-size:15px;font-weight:700;color:#0b2018;background:#7fe3c0;border:none;border-radius:12px;padding:12px 30px;margin:5px;cursor:pointer}
+#mask button.ad{color:#ffd76e;background:#241f10;border:1px solid #7a6a2e}
+#mask button:active{transform:scale(.95)}
+#adMask{position:fixed;inset:0;background:rgba(6,9,20,.9);display:none;flex-direction:column;align-items:center;justify-content:center;z-index:90}
+#adMask.on{display:flex}
+#adBox{width:min(78vw,300px);background:#141a30;border:1px solid #3a4a86;border-radius:14px;padding:18px;text-align:center}
+#adBox .tag{font-size:12px;color:#ffd76e;margin-bottom:8px}
+#adBox .big{font-size:40px;margin:8px 0}
+#adBox .desc{font-size:12px;color:#8fa0d8;line-height:1.7;margin-bottom:10px}
+#adBox .cd{font-size:22px;font-weight:800;color:#7fe3c0;margin-bottom:12px}
+#adClose{font-size:13px;color:#b8c6f2;background:#1a2340;border:1px solid #3a4a86;border-radius:10px;padding:8px 22px;cursor:pointer}
+#adClose:disabled{opacity:.4}
+#toast{position:fixed;left:50%;bottom:130px;transform:translateX(-50%);background:rgba(20,26,48,.95);border:1px solid #3a4a86;color:#eaf0ff;font-size:13px;border-radius:12px;padding:9px 16px;opacity:0;transition:opacity .25s;pointer-events:none;z-index:70;max-width:86vw;text-align:center}
+#toast.on{opacity:1}
+</style>
+</head>
+<body>
+<header>
+  <div><h1>羊了个羊·星球版</h1><span id="lvTag">第1关</span><span id="streakTag">连败保护</span></div>
+  <div id="hdR">
+    <span id="adTag">广告 0/3</span>
+    <button id="muteBtn" aria-label="静音开关">🔊</button>
+  </div>
+</header>
+<div id="stats">剩余 <b id="left">--</b> 块 · 已消除 <b id="cleared">0</b> 组 · 洗牌 <b id="shfN">1</b> 移出 <b id="mvN">1</b></div>
+<div id="board"></div>
+<div id="props">
+  <button class="propBtn" id="shfBtn">🪄 洗牌 ×1</button>
+  <button class="propBtn" id="mvBtn">📤 移出 ×1</button>
+</div>
+<div id="trayWrap">
+  <div id="trayLabel">— 槽位 7 格 · 集齐 3 个同款自动消除 —</div>
+  <div id="tray"></div>
+  <div id="trayBarWrap"><div id="trayBar"></div></div>
+</div>
+
+<div id="mask">
+  <h2 id="maskTitle">羊了个羊 · 星球版</h2>
+  <p id="maskText">点最上层的星球收进槽位，3 个同款自动消除。
+槽位满 7 个没凑成就输了。</p>
+  <button id="startBtn">开始游戏</button>
+  <button id="resumeBtn" class="ad" style="display:none">继续上局</button>
+</div>
+
+<div id="adMask">
+  <div id="adBox">
+    <div class="tag">广告演示位（自愿观看 · 本局第 <span id="adN">1</span>/3 次）</div>
+    <div class="big">🎬</div>
+    <div class="desc">这是模拟广告演示：只有你点按钮才会出现，
+全程没有强制弹窗，也没有全屏插屏。</div>
+    <div class="cd"><span id="adCd">3</span> 秒</div>
+    <button id="adClose" disabled>✕ 关闭并领取</button>
+  </div>
+</div>
+<div id="toast"></div>
+
+<script>
+/* ============ 羊了个羊·星球版 v2 —— 广告不烦人 + 难度更顺 ============ */
+var KINDS=['🐑','⭐','🌙','🪐','🚀','🛸','☄️','🔭','🌍','🌵'];
+var AD_MAX=3;
+var AD_MS=(window.__AD_MS!==undefined)?window.__AD_MS:3000; /* 测试时可调快 */
+
+var tiles=[],tray=[],level=1,playing=false;
+var shuffles=1,moves=1,adUses=0,cleared=0,streak=0,startAt=0;
+var muted=false,unlocked=false,ac=null,bgmTimer=null,bgmStep=0;
+var blockedSet={},uidSeq=0;
+
+/* ---------- 基础工具 ---------- */
+function $(id){return document.getElementById(id)}
+function store(k,v){try{if(v===undefined){var r=localStorage.getItem(k);return r===null?null:JSON.parse(r)}localStorage.setItem(k,JSON.stringify(v))}catch(e){return null}}
+function toast(msg,ms){var t=$('toast');t.textContent=msg;t.classList.add('on');clearTimeout(toast._h);toast._h=setTimeout(function(){t.classList.remove('on')},ms||1600)}
+
+/* ---------- 音频（合成，无外部资源） ---------- */
+function ensureAudio(){
+  if(unlocked)return;
+  try{
+    var C=window.AudioContext||window.webkitAudioContext;
+    if(!C)return;
+    ac=new C();
+    unlocked=true;
+    startBGM();
+  }catch(e){ac=null}
+}
+function tone(freq,dur,type,vol,delay){
+  if(!ac||muted)return;
+  try{
+    var t0=ac.currentTime+(delay||0);
+    var o=ac.createOscillator(),g=ac.createGain();
+    o.type=type||'sine';o.frequency.value=freq;
+    g.gain.setValueAtTime(vol||.08,t0);
+    g.gain.exponentialRampToValueAtTime(.0001,t0+dur);
+    o.connect(g);g.connect(ac.destination);
+    o.start(t0);o.stop(t0+dur+.02);
+  }catch(e){}
+}
+/* 五类音效：点选 / 放入槽 / 三消 / 道具·奖励 / 结算 */
+function sfxPick(){tone(660,.05,'square',.05)}
+function sfxSlot(){tone(330,.07,'sine',.07);tone(220,.09,'sine',.05,.05)}
+function sfxClear(){tone(523,.09,'triangle',.09);tone(659,.09,'triangle',.09,.07);tone(784,.14,'triangle',.09,.14)}
+function sfxProp(){tone(880,.06,'square',.06);tone(1174,.08,'square',.06,.06)}
+function sfxWin(){[523,659,784,1046,784,1046].forEach(function(f,i){tone(f,.16,'triangle',.09,i*.12)})}
+function sfxLose(){[392,330,262,196].forEach(function(f,i){tone(f,.18,'sawtooth',.05,i*.14)})}
+function startBGM(){
+  if(bgmTimer)clearInterval(bgmTimer);
+  bgmTimer=setInterval(function(){
+    if(muted||!ac||document.hidden)return;
+    var seq=[0,2,4,2,0,3,5,3];
+    var f=[261.6,311.1,349.2,392,466.2,523.3,622.3,698.5][seq[bgmStep%seq.length]];
+    tone(f,.5,'sine',.028);
+    if(bgmStep%8===0)tone(f/2,1.4,'sine',.02);
+    bgmStep++;
+  },460);
+}
+function setMute(m){
+  muted=m;store('spv2_mute',m);
+  $('muteBtn').textContent=m?'🔇':'🔊';
+}
+/* ---------- 首次交互解锁音频 ---------- */
+function firstTouch(){
+  ensureAudio();
+  if(ac&&ac.state==='suspended'&&ac.resume)ac.resume();
+  document.removeEventListener('pointerdown',firstTouch);
+  document.removeEventListener('touchstart',firstTouch);
+}
+document.addEventListener('pointerdown',firstTouch);
+document.addEventListener('touchstart',firstTouch);
+$('muteBtn').addEventListener('click',function(e){e.stopPropagation();setMute(!muted);toast(muted?'已静音':'声音已开启',900)});
+
+/* ---------- 关卡配置（难度曲线放缓） ---------- */
+function levelCfg(lv){
+  var layers=lv<=2?2:3;
+  var rows=lv<=4?3:4;
+  var kinds=Math.min(4+Math.floor((lv-1)/2),8);
+  if(lv>=6)rows=4;
+  return {layers:layers,rows:rows,kinds:kinds};
+}
+
+/* ---------- 发牌 ---------- */
+function newDeal(lv){
+  level=lv; /* 同步全局关卡号，存档/连败保护判断都以它为准 */
+  var cfg=levelCfg(lv);
+  var kindN=cfg.kinds;
+  var protectedRun=(streak>=2&&lv===level);
+  if(protectedRun)kindN=Math.max(3,kindN-1);
+  var perLayer=6*cfg.rows,total=perLayer*cfg.layers;
+  var counts=[],base=Math.floor(total/kindN/3)*3,rest=total-base*kindN;
+  for(var i=0;i<kindN;i++)counts.push(base);
+  for(var r=0;r<rest;r+=3)counts[r/3%kindN]+=3;
+  var pool=[];
+  for(i=0;i<kindN;i++)for(var j=0;j<counts[i];j++)pool.push(KINDS[i]);
+  for(i=pool.length-1;i>0;i--){var p=Math.floor(Math.random()*(i+1));var tmp=pool[i];pool[i]=pool[p];pool[p]=tmp}
+  tiles=[];
+  uidSeq=0;
+  var idx=0;
+  for(var l=0;l<cfg.layers;l++){
+    var slots=[];
+    for(var gx=0;gx<6;gx++)for(var gy=0;gy<cfg.rows;gy++)slots.push({gx:gx,gy:gy});
+    for(var s=slots.length-1;s>0;s--){var q=Math.floor(Math.random()*(s+1));var t2=slots[s];slots[s]=slots[q];slots[q]=t2}
+    for(s=0;s<slots.length;s++){
+      tiles.push({id:uidSeq++,k:pool[idx++],l:l,gx:slots[s].gx,gy:slots[s].gy});
+    }
+  }
+  tray=[];cleared=0;adUses=0;
+  shuffles=1;moves=1;
+  if(streak>=1&&lv===level){shuffles=2;moves=2} /* 连败保护：道具+1 */
+  startAt=Date.now();
+  playing=true;
+  $('lvTag').textContent='第'+lv+'关';
+  $('streakTag').style.display=(streak>=1&&lv===level)?'inline-block':'none';
+  save();
+  renderAll();
+}
+
+/* ---------- 覆盖判定 ---------- */
+function layout(){
+  var bw=$('board').clientWidth||360;
+  var ts=Math.max(30,Math.min(52,Math.floor((bw-24)/6.6)));
+  var stepX=ts+4,stepY=ts+4,ox=Math.round(ts*.34),oy=Math.round(ts*.34);
+  return {ts:ts,stepX:stepX,stepY:stepY,ox:ox,oy:oy};
+}
+function rectOf(t,L){
+  L=L||layout();
+  var x=t.gx*L.stepX+t.l*L.ox+8;
+  var y=t.gy*L.stepY+t.l*L.oy+6;
+  return {x:x,y:y,w:L.ts,h:L.ts};
+}
+function overlap(a,b,m){
+  m=m||6;
+  return a.x+m<b.x+b.w&&b.x+m<a.x+a.w&&a.y+m<b.y+b.h&&b.y+m<a.y+a.h;
+}
+function calcBlocked(){
+  blockedSet={};
+  for(var i=0;i<tiles.length;i++){
+    var a=tiles[i],ra=rectOf(a);
+    for(var j=0;j<tiles.length;j++){
+      if(i===j)continue;
+      var b=tiles[j];
+      if(b.l<=a.l)continue;
+      if(overlap(ra,rectOf(b))){blockedSet[a.id]=1;break}
+    }
+  }
+}
+function isBlocked(id){return !!blockedSet[id]}
+
+/* ---------- 渲染 ---------- */
+function renderAll(){
+  calcBlocked();
+  var L=layout(),bd=$('board');
+  bd.innerHTML='';
+  tiles.forEach(function(t){
+    var r=rectOf(t,L);
+    var el=document.createElement('div');
+    el.className='tile'+(isBlocked(t.id)?' dim':'');
+    el.style.left=r.x+'px';el.style.top=r.y+'px';
+    el.style.width=L.ts+'px';el.style.height=L.ts+'px';
+    el.style.fontSize=Math.round(L.ts*.52)+'px';
+    el.style.zIndex=t.l*100+t.id%100;
+    el.textContent=t.k;
+    el.addEventListener('pointerdown',function(e){e.stopPropagation();pick(t.id,el)});
+    bd.appendChild(el);
+  });
+  var tr=$('tray');tr.innerHTML='';
+  for(var i=0;i<7;i++){
+    var s=document.createElement('div');
+    s.className='slot';
+    if(tray[i]){s.textContent=tray[i];s.classList.add('pop')}
+    tr.appendChild(s);
+  }
+  $('left').textContent=tiles.length;
+  $('cleared').textContent=cleared;
+  $('shfN').textContent=shuffles;
+  $('mvN').textContent=moves;
+  $('adTag').textContent='广告 '+adUses+'/'+AD_MAX;
+  $('trayBar').style.width=(tray.length/7*100)+'%';
+  $('shfBtn').textContent=shuffles>0?('🪄 洗牌 ×'+shuffles):('🪄 洗牌 +1（看广告）');
+  $('mvBtn').textContent=moves>0?('📤 移出 ×'+moves):('📤 移出 +1（看广告）');
+  $('shfBtn').classList.toggle('ad',shuffles===0);
+  $('mvBtn').classList.toggle('ad',moves===0);
+}
+
+/* ---------- 核心操作 ---------- */
+function pick(id,el){
+  if(!playing)return;
+  if(isBlocked(id)){
+    sfxSlot();
+    if(el&&el.animate)el.animate([{transform:'translateX(0)'},{transform:'translateX(-5px)'},{transform:'translateX(5px)'},{transform:'translateX(0)'}],{duration:150});
+    return;
+  }
+  var t=null,idx=-1;
+  for(var i=0;i<tiles.length;i++){if(tiles[i].id===id){t=tiles[i];idx=i;break}}
+  if(!t)return;
+  sfxPick();
+  tiles.splice(idx,1);
+  tray.push(t.k);
+  tray.sort(function(a,b){return KINDS.indexOf(a)-KINDS.indexOf(b)});
+  var hit=false;
+  for(var x=0;x+2<tray.length;x++){
+    if(tray[x]===tray[x+1]&&tray[x]===tray[x+2]){tray.splice(x,3);hit=true;break}
+  }
+  if(hit){cleared++;sfxClear();toast('消除！×'+cleared,800)}
+  else sfxSlot();
+  save();
+  renderAll();
+  endCheck();
+}
+function endCheck(){
+  if(!playing)return;
+  if(tiles.length===0&&tray.length===0){win();return}
+  if(tray.length>=7||(tiles.length===0&&tray.length>0)){lose();return}
+}
+function win(){
+  playing=false;
+  sfxWin();
+  var secs=Math.max(1,Math.round((Date.now()-startAt)/1000));
+  try{localStorage.removeItem('spv2_save')}catch(e){}
+  $('maskTitle').textContent='🎉 过关！';
+  $('maskText').textContent='第 '+level+' 关完成 · 用时 '+secs+' 秒 · 消除 '+cleared+' 组\n难度会缓步上升，下一关多一点点。';
+  $('startBtn').textContent='下一关 ➜';
+  $('resumeBtn').style.display='none';
+  var rv=$('adRevive');if(rv)rv.style.display='none';
+  $('mask').classList.remove('hide');
+}
+function lose(){
+  playing=false;
+  sfxLose();
+  streak++;
+  store('spv2_streak',streak);
+  var canAd=adUses<AD_MAX;
+  $('maskTitle').textContent='槽位满了';
+  $('maskText').textContent='第 '+level+' 关差一点。连败 '+streak+' 次：'+(streak>=1?'下一把道具 +1':'')+(streak>=2?'、牌面更简单':'')+'（连败保护）。';
+  $('startBtn').textContent='重新来';
+  $('resumeBtn').style.display='none';
+  makeReviveBtn();
+  $('adRevive').style.display=canAd?'inline-block':'none';
+  $('mask').classList.remove('hide');
+}
+function makeReviveBtn(){
+  if($('adRevive'))return;
+  var b=document.createElement('button');
+  b.id='adRevive';b.className='ad';b.textContent='▶ 看广告复活（移出 3 块）';
+  b.addEventListener('click',function(){
+    $('mask').classList.add('hide');
+    showAd(function(){revive()});
+  });
+  $('mask').appendChild(b);
+}
+function revive(){
+  playing=true;
+  var n=Math.min(3,tray.length);
+  for(var i=0;i<n;i++){
+    var k=tray.pop();
+    var s=topSlot();
+    tiles.push({id:uidSeq++,k:k,l:s.l,gx:s.gx,gy:s.gy});
+  }
+  renderAll();save();
+  toast('复活！'+n+' 块已放回棋盘顶部',1500);
+}
+function topSlot(){
+  var maxL=0;
+  tiles.forEach(function(t){if(t.l>maxL)maxL=t.l});
+  var rows=levelCfg(level).rows;
+  for(var tries=0;tries<60;tries++){
+    var gx=Math.floor(Math.random()*6),gy=Math.floor(Math.random()*rows);
+    var occ=tiles.some(function(t){return t.l===maxL&&t.gx===gx&&t.gy===gy});
+    if(!occ)return {l:maxL,gx:gx,gy:gy};
+  }
+  return {l:maxL+1,gx:0,gy:0};
+}
+
+/* ---------- 道具 ---------- */
+$('shfBtn').addEventListener('click',function(){
+  if(!playing)return;
+  if(shuffles>0){shuffles--;doShuffle();sfxProp()}
+  else askAd('洗牌+1',function(){shuffles++;renderAll();toast('洗牌 +1 已到账',1200)});
+});
+$('mvBtn').addEventListener('click',function(){
+  if(!playing)return;
+  if(tray.length===0){toast('槽位是空的，先收几块',1200);return}
+  if(moves>0){moves--;var n=Math.min(3,tray.length);for(var i=0;i<n;i++){var k=tray.pop();var s=topSlot();tiles.push({id:uidSeq++,k:k,l:s.l,gx:s.gx,gy:s.gy})}sfxProp();renderAll();save();toast('已把 '+n+' 块放回顶部',1200)}
+  else askAd('移出+1',function(){moves++;renderAll();toast('移出 +1 已到账',1200)});
+});
+function doShuffle(){
+  var pos=tiles.map(function(t){return {l:t.l,gx:t.gx,gy:t.gy}});
+  for(var i=pos.length-1;i>0;i--){var p=Math.floor(Math.random()*(i+1));var tmp=pos[i];pos[i]=pos[p];pos[p]=tmp}
+  tiles.forEach(function(t,i){t.l=pos[i].l;t.gx=pos[i].gx;t.gy=pos[i].gy});
+  renderAll();save();
+}
+
+/* ---------- 广告（自愿 · 每局≤3 · 无强制弹窗） ---------- */
+var adCb=null,adTimer=null;
+function showAd(cb){
+  if(adUses>=AD_MAX){toast('本局广告位已用完（无强制弹窗）',1800);return}
+  adCb=cb;
+  $('adN').textContent=adUses+1;
+  $('adCd').textContent='3';
+  $('adClose').disabled=true;
+  $('adMask').classList.add('on');
+  sfxProp();
+  var cd=3;
+  adTimer=setInterval(function(){
+    cd--;
+    $('adCd').textContent=cd>0?cd:'0';
+    if(cd<=0){clearInterval(adTimer);$('adClose').disabled=false}
+  },AD_MS/3);
+}
+function askAd(label,cb){showAd(cb)}
+$('adClose').addEventListener('click',function(){
+  clearInterval(adTimer);
+  $('adMask').classList.remove('on');
+  adUses++;
+  $('adTag').textContent='广告 '+adUses+'/'+AD_MAX;
+  if(adCb){var cb=adCb;adCb=null;cb()}
+  save();renderAll();
+});
+
+/* ---------- 存档（中途存档，关掉再开接着玩） ---------- */
+function save(){
+  if(!playing&&!tiles.length)return;
+  try{
+    localStorage.setItem('spv2_save',JSON.stringify({
+      v:2,level:level,tiles:tiles.map(function(t){return {k:t.k,l:t.l,gx:t.gx,gy:t.gy}}),
+      tray:tray.slice(),shuffles:shuffles,moves:moves,adUses:adUses,cleared:cleared,startAt:startAt
+    }));
+  }catch(e){}
+}
+function loadSave(){return store('spv2_save')}
+
+/* ---------- 流程入口 ---------- */
+function startFresh(){
+  streak=store('spv2_streak')||0;
+  newDeal(level);
+  $('mask').classList.add('hide');
+}
+function resumeFrom(sv){
+  level=sv.level;streak=store('spv2_streak')||0;
+  tiles=sv.tiles.map(function(t){return {id:uidSeq++,k:t.k,l:t.l,gx:t.gx,gy:t.gy}});
+  tray=sv.tray.slice();shuffles=sv.shuffles;moves=sv.moves;
+  adUses=sv.adUses||0;cleared=sv.cleared||0;startAt=sv.startAt||Date.now();
+  playing=true;
+  $('lvTag').textContent='第'+level+'关';
+  $('streakTag').style.display='none';
+  $('mask').classList.add('hide');
+  renderAll();
+}
+$('startBtn').addEventListener('click',function(){
+  var t=$('startBtn').textContent;
+  if(t.indexOf('下一关')>=0){level++;store('spv2_streak',0);streak=0}
+  startFresh();
+});
+$('resumeBtn').addEventListener('click',function(){
+  var sv=loadSave();
+  if(sv)resumeFrom(sv);else startFresh();
+});
+
+function boot(){
+  setMute(!!store('spv2_mute'));
+  makeReviveBtn();
+  var sv=loadSave();
+  store('spv2_seen',1);
+  if(sv&&sv.v===2&&sv.tiles&&sv.tiles.length){
+    $('maskTitle').textContent='欢迎回来';
+    $('maskText').textContent='检测到上局进度：第 '+sv.level+' 关，剩 '+sv.tiles.length+' 块。';
+    $('startBtn').textContent='重新开始';
+    $('resumeBtn').style.display='inline-block';
+    level=sv.level;
+  }else{
+    $('maskTitle').textContent='羊了个羊 · 星球版';
+    $('maskText').textContent='点最上层的星球收进槽位，3 个同款自动消除。\n槽位满 7 个没凑成就输了。';
+    $('startBtn').textContent='开始游戏';
+    $('resumeBtn').style.display='none';
+  }
+}
+boot();
+
+window.addEventListener('resize',function(){if(playing)renderAll()});
+document.addEventListener('visibilitychange',function(){if(document.hidden&&adTimer)clearInterval(adTimer)});
+/* 测试钩子（不影响玩法） */
+window.__G={tiles:function(){return tiles},tray:function(){return tray},blocked:function(){return blockedSet},
+  pick:pick,endCheck:endCheck,win:win,lose:lose,showAd:showAd,askAd:askAd,doShuffle:doShuffle,setMute:setMute,
+  state:function(){return {level:level,playing:playing,adUses:adUses,cleared:cleared,streak:streak,shuffles:shuffles,moves:moves}},
+  newDeal:newDeal,save:save,loadSave:loadSave,topSlot:topSlot,revive:revive,resumeFrom:resumeFrom,levelCfg:levelCfg};
+</script>
+</body>
+</html>
